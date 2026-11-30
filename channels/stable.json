@@ -1,0 +1,51 @@
+{
+    "schema":  1,
+    "channel":  "stable",
+    "versionName":  "14.1",
+    "versionCode":  10516,
+    "publishedAt":  "2026-11-30",
+    "notes":  "ArcaneTV 14.1\n\n【重要】\n- 从这个版本起，ArcaneTV 换成新的安装包身份，和旧版是两个不同的 App。需要手动下载安装一次，之后会自动更新；旧版不会再收到更新，可以卸载\n- 旧版的数据不会自动带过来。一般设置可以在旧版设置里的「备份与同步」导出、在新版导入；观看历史、登录信息和 API Key 需要重新添加\n\n【海报】\n- 改进：设置了 TMDB 图片代理时，海报也使用合适的尺寸并提前下载，不再每张都现下载大图\n- 改进：首页顶部的大图会提前下载好相邻作品的，移动焦点时直接显示\n- 改进：首页顶部大图不用等画面排版就开始加载，部分电视上不再慢半拍\n- 改进：后台预下载会让路给屏幕上正在加载的图片，按遥控器时暂停\n- 改进：记住能连上的 TMDB 图片地址，下次启动不用再试一遍\n- 改进：海报墙的海报和其他首页共用缓存\n- 改进：低配电视的首页大图使用较小尺寸，加载更快\n\n【更新】\n- 修复：点「安装更新」后界面会卡住几秒",
+    "minSupportedCode":  0,
+    "apks":  {
+                 "arm32":  {
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.1/ArcaneTV-14.1-arm32.apk",
+                               "sha256":  "74cdfc34ee03d18d7736b6a98faf28808b68bdaf4e274ce45dc6456dbad607fc",
+                               "size":  73536558,
+                               "dm":  {
+                                          "p28":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.1/ArcaneTV-14.1-arm32-p28.dm",
+                                                      "sha256":  "5c538a809eeef609992d9898e562ed9b6f2427d4f1c41b48148d7dce9e8e173e"
+                                                  },
+                                          "p31":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.1/ArcaneTV-14.1-arm32-p31.dm",
+                                                      "sha256":  "a1c3d53f0b8f0020edad50034f7724d8ef5c3b7abb7d3e4c5b20b51fa3a15db0"
+                                                  }
+                                      }
+                           },
+                 "arm64":  {
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.1/ArcaneTV-14.1-arm64.apk",
+                               "sha256":  "2c49635319ab32c54b3a42453e96543e69a4c1a74e5a9483d941387ccbd6ad1e",
+                               "size":  76124910,
+                               "dm":  {
+                                          "p28":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.1/ArcaneTV-14.1-arm64-p28.dm",
+                                                      "sha256":  "5c538a809eeef609992d9898e562ed9b6f2427d4f1c41b48148d7dce9e8e173e"
+                                                  },
+                                          "p31":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.1/ArcaneTV-14.1-arm64-p31.dm",
+                                                      "sha256":  "a1c3d53f0b8f0020edad50034f7724d8ef5c3b7abb7d3e4c5b20b51fa3a15db0"
+                                                  }
+                                      }
+                           }
+             },
+    "mirrors":  [
+                    "https://gh-proxy.com/",
+                    "https://gh.acmsz.top/",
+                    "https://cdn.akaere.online/",
+                    "https://ghm.078465.xyz/",
+                    "https://github.tbap.top/",
+                    "https://gh-proxy.org/",
+                    "https://ghfast.top/",
+                    "https://gh.sixyin.com/"
+                ]
+}
