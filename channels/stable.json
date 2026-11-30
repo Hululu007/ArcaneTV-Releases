@@ -1,39 +1,39 @@
 {
     "schema":  1,
     "channel":  "stable",
-    "versionName":  "14.6",
-    "versionCode":  10521,
+    "versionName":  "14.7",
+    "versionCode":  10522,
     "publishedAt":  "2026-11-30",
-    "notes":  "ArcaneTV 14.6\r\n\r\n【本地弹幕】\r\n- 修复本地弹幕在匹配弹幕时整个停止的问题：单个弹幕平台请求出错不再让服务退出\r\n- 本地弹幕万一停止，会自动重新启动，并重新匹配当前这一集\r\n- 诊断日志会记录本地弹幕停止的原因\r\n\r\n【修复】\r\n- 插件首页长按海报进入搜索结果页后，焦点丢失、遥控器没反应\r\n- 分类页、搜索页刚打开时偶尔没有焦点，现在会自动补上",
+    "notes":  "ArcaneTV 14.7\r\n\r\n【本地弹幕】\r\n- 修复部分电视上本地弹幕一匹配弹幕就停止、反复重启后显示「已停止（反复退出）」的问题",
     "minSupportedCode":  0,
     "apks":  {
                  "arm32":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.6/ArcaneTV-14.6-arm32.apk",
-                               "sha256":  "da8a6b3404039840e15a3fa093b25ac7ccc68d53b8b34c8f632169eebde2f1f2",
-                               "size":  73549950,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.7/ArcaneTV-14.7-arm32.apk",
+                               "sha256":  "bc56738fb4ebe6294da7610e6ed0be2023722cd8cb2a2aa128b9b8bc24c5c014",
+                               "size":  73552456,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.6/ArcaneTV-14.6-arm32-p28.dm",
-                                                      "sha256":  "e016937dbab7de7872a50cad99a6a31bb63c755f1240097501796d67dfdc11a5"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.7/ArcaneTV-14.7-arm32-p28.dm",
+                                                      "sha256":  "8f8a0797dfb6206a028222c11d1948530a2110832a89c08f14c9b8a23c1a84ec"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.6/ArcaneTV-14.6-arm32-p31.dm",
-                                                      "sha256":  "305a079e82ca8eed1f8ee8ae215f68db6c17cda828f97e9895ed4ae1cf963d4e"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.7/ArcaneTV-14.7-arm32-p31.dm",
+                                                      "sha256":  "a977ce6adc87b15cec17572c2c0adb21bcea7f58d4c08df10f4bf6351e785677"
                                                   }
                                       }
                            },
                  "arm64":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.6/ArcaneTV-14.6-arm64.apk",
-                               "sha256":  "662b0c54ea3a0c75bed3dbf180addf92a7a2c49068e513109b8c89d45938885c",
-                               "size":  76138454,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.7/ArcaneTV-14.7-arm64.apk",
+                               "sha256":  "4bfb5f4cea2b81bc606fa5fe7ba66ad8200ac01aeab68e8956fd34b092197024",
+                               "size":  76141260,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.6/ArcaneTV-14.6-arm64-p28.dm",
-                                                      "sha256":  "e016937dbab7de7872a50cad99a6a31bb63c755f1240097501796d67dfdc11a5"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.7/ArcaneTV-14.7-arm64-p28.dm",
+                                                      "sha256":  "8f8a0797dfb6206a028222c11d1948530a2110832a89c08f14c9b8a23c1a84ec"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.6/ArcaneTV-14.6-arm64-p31.dm",
-                                                      "sha256":  "305a079e82ca8eed1f8ee8ae215f68db6c17cda828f97e9895ed4ae1cf963d4e"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v14.7/ArcaneTV-14.7-arm64-p31.dm",
+                                                      "sha256":  "a977ce6adc87b15cec17572c2c0adb21bcea7f58d4c08df10f4bf6351e785677"
                                                   }
                                       }
                            }
