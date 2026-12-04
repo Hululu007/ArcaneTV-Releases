@@ -1,39 +1,39 @@
 {
     "schema":  1,
     "channel":  "stable",
-    "versionName":  "16.2",
-    "versionCode":  10537,
+    "versionName":  "16.3",
+    "versionCode":  10538,
     "publishedAt":  "2026-12-04",
-    "notes":  "ArcaneTV 16.2\n\n修复：蓝光原盘 ISO 双层杜比视界影片硬解卡死无画面并自动回退软解的问题，恢复硬解直出并点亮杜比视界。\n修复：仅支持 Profile 5 的设备播放双层兼容杜比视界片源时解码器匹配异常的问题，自动回退硬件 HEVC 解码 HDR10。\n修复：退出电视直播页面未释放播放器实例导致多次进出内存累积，以及同名分组或重复条目引发列表闪退的问题。\n修复：跳过片尾自动切集后完播记录偶发被旧进度覆盖、极短片源误跳片头，以及电影或末集结束未清零「播完本集」睡眠定时的问题。\n修复：播放控制栏「1.25x」倍速错显为「1.3x」、低分屏媒体信息卡片无法上下滚动，以及片头片尾微调面板与换线路弹窗关闭后焦点未返还入口的问题。\n修复：主页搜索进入页面时自动弹出电视输入法吞方向键的问题，改为按 OK 键唤起键盘，搜完按下键直达首张结果卡片。\n修复：流媒体分片与无缓冲预排队偶发断流未自动重连、媒体库原盘直连识别，以及旧备份含重复记录时整包拒绝恢复的问题。",
+    "notes":  "ArcaneTV 16.3\n\n修复：全局观看历史单条删除及切换批量删除模式时偶发焦点丢失的问题。\n修复：沉浸式与海报墙首页在空列表状态下默认焦点无效及缺少「打开设置」入口的问题，消除海报墙上下跨行滑动时的二次微跳。\n修复：弹窗打开时因固定延迟抢焦点偶发失焦、手动匹配与编辑输入框收起输入法后光标锁在行首，以及部分页面按钮点击隐藏后焦点未自动移交的问题。\n修复：开启在线字幕时呼出播放控制栏或提示面板导致字幕叠压底部按钮，以及 540p 低分屏电视上多处弹窗超屏裁剪的问题。\n修复：自动匹配帧率切换黑屏期间暂停或切后台后返回仍自动续播，以及流媒体并发探测取消不及时与分类列表翻页同帧点开详情偶发无响应的问题。\n修复：冷启动读取上次退出记录与加密备份解锁阻塞主线程、播放过渡背景大图内存占用偏高，以及诊断日志对局域网协议地址脱敏不全的问题。",
     "minSupportedCode":  0,
     "apks":  {
                  "arm32":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.2/ArcaneTV-16.2-arm32.apk",
-                               "sha256":  "7baafe9fd19b863ae2a6f39f8f65c9005e3987761800eedfd161e58bfd48a8f3",
-                               "size":  73639436,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.3/ArcaneTV-16.3-arm32.apk",
+                               "sha256":  "d11556ea606d66b5ab3b91cf2be8b1e339840290d174992c30b2600edade9c30",
+                               "size":  73637184,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.2/ArcaneTV-16.2-arm32-p28.dm",
-                                                      "sha256":  "09ad2c2e5ce7e2f73727bc7843556805567248431f32ea0c27f2b97ec46f4e72"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.3/ArcaneTV-16.3-arm32-p28.dm",
+                                                      "sha256":  "b2081ae5492fae377f666b656cd75c020ac737aec6288e6831a3493a8c9272cf"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.2/ArcaneTV-16.2-arm32-p31.dm",
-                                                      "sha256":  "542593361d5bc2689ebf107bf35641e820a8084ab2d4f9eadee28c32c0db8222"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.3/ArcaneTV-16.3-arm32-p31.dm",
+                                                      "sha256":  "42fde9046e41c87c43dc8bcb40ca2cc5c42bdef0b13f1c799996d08c96312894"
                                                   }
                                       }
                            },
                  "arm64":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.2/ArcaneTV-16.2-arm64.apk",
-                               "sha256":  "f5f4a894bfd63e96a19872fbf1483c863c23451763593bcca67b13de2685204a",
-                               "size":  76227656,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.3/ArcaneTV-16.3-arm64.apk",
+                               "sha256":  "e9a5b450cc5000fd2781a2f4a5b385d53eabd5ec9a1550ac75173bad3771e5b4",
+                               "size":  76225488,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.2/ArcaneTV-16.2-arm64-p28.dm",
-                                                      "sha256":  "09ad2c2e5ce7e2f73727bc7843556805567248431f32ea0c27f2b97ec46f4e72"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.3/ArcaneTV-16.3-arm64-p28.dm",
+                                                      "sha256":  "b2081ae5492fae377f666b656cd75c020ac737aec6288e6831a3493a8c9272cf"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.2/ArcaneTV-16.2-arm64-p31.dm",
-                                                      "sha256":  "542593361d5bc2689ebf107bf35641e820a8084ab2d4f9eadee28c32c0db8222"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v16.3/ArcaneTV-16.3-arm64-p31.dm",
+                                                      "sha256":  "42fde9046e41c87c43dc8bcb40ca2cc5c42bdef0b13f1c799996d08c96312894"
                                                   }
                                       }
                            }
