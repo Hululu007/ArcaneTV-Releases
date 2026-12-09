@@ -1,39 +1,39 @@
 {
     "schema":  1,
     "channel":  "stable",
-    "versionName":  "18.4",
-    "versionCode":  10559,
+    "versionName":  "18.5",
+    "versionCode":  10560,
     "publishedAt":  "2026-12-09",
-    "notes":  "ArcaneTV 18.4\r\n- 修复：开启双层杜比视界 FEL 合成播放部分 4K 片源时，基础层初始化数据含空占位块导致硬件解码器配置失败并误回退软件解码报错的问题，现严格优先硬件解码并在不支持硬件管线时安全回退直出不崩溃\r\n- 修复：部分支持 HDR10 的电视或盒子在双层杜比视界 FEL 合成模式下因驱动未提供带透明通道的 10-bit 色彩配置而误判回落 SDR 的问题，正常开启 10-bit PQ HDR10 输出\r\n- 修复：播放本地存储或外部挂载目录下的视频与蓝光原盘 ISO 文件（含空格、中文及特殊符号文件名）时提示不支持播放结构或协议的问题，直接走本地文件读取",
+    "notes":  "ArcaneTV 18.5\r\n- 修复：部分电视或盒子开启双层杜比视界 FEL 合成播放 4K 片源时，因硬件解码器与图像读取缓冲不兼容导致初始化失败的问题，改走原生纹理直连合成以提升硬件解码兼容性并保持裁剪比例准确\r\n- 修复：双层杜比视界 FEL 合成模式下硬件解码器初始化失败时误切入软件解码并弹出报错窗口的问题，现于同一次初始化流程内自动无感回退硬件基础层直出播放",
     "minSupportedCode":  0,
     "apks":  {
                  "arm32":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.4/ArcaneTV-18.4-arm32.apk",
-                               "sha256":  "2a075ea06559955a4e119508b6f4266937e42f0281675870171b38894cc0225c",
-                               "size":  74320840,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.5/ArcaneTV-18.5-arm32.apk",
+                               "sha256":  "0dc1d9110c51c06a91a053979bf85a9d6727962ee025154491e66c6300c2e244",
+                               "size":  74328168,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.4/ArcaneTV-18.4-arm32-p28.dm",
-                                                      "sha256":  "c2c3e1cc51916d267118ff7dc8a71160f0173236e8e5806b7b211d664c3db2d0"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.5/ArcaneTV-18.5-arm32-p28.dm",
+                                                      "sha256":  "ded31626a3d60d5e28ba7e334cc89687ff4fc4a2f90ceac7b003776cbbc47928"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.4/ArcaneTV-18.4-arm32-p31.dm",
-                                                      "sha256":  "439a81c27475932894f66d5d96fd4013daa47300035cba99200a1ddc602af37d"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.5/ArcaneTV-18.5-arm32-p31.dm",
+                                                      "sha256":  "bda1418f992a52be387d5efc4cec481eca674f04f1f873d48480f691ec8351fa"
                                                   }
                                       }
                            },
                  "arm64":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.4/ArcaneTV-18.4-arm64.apk",
-                               "sha256":  "81c793e2c31eb0bb7e072a89da919c6361fb343a7241440e2278fb55932b52a2",
-                               "size":  76910176,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.5/ArcaneTV-18.5-arm64.apk",
+                               "sha256":  "72f391f7e3de6ccbba5e992010bab1539e6d77d4d971e1ea01d1a1a740e52aa5",
+                               "size":  76917308,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.4/ArcaneTV-18.4-arm64-p28.dm",
-                                                      "sha256":  "c2c3e1cc51916d267118ff7dc8a71160f0173236e8e5806b7b211d664c3db2d0"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.5/ArcaneTV-18.5-arm64-p28.dm",
+                                                      "sha256":  "ded31626a3d60d5e28ba7e334cc89687ff4fc4a2f90ceac7b003776cbbc47928"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.4/ArcaneTV-18.4-arm64-p31.dm",
-                                                      "sha256":  "439a81c27475932894f66d5d96fd4013daa47300035cba99200a1ddc602af37d"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v18.5/ArcaneTV-18.5-arm64-p31.dm",
+                                                      "sha256":  "bda1418f992a52be387d5efc4cec481eca674f04f1f873d48480f691ec8351fa"
                                                   }
                                       }
                            }
